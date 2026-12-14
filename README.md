@@ -22,3 +22,7 @@ Google Analytics 4 utiliza la propiedad independiente `Agenda del congreso CMN 2
 La app envía únicamente la vista inicial de página y no añade eventos de búsquedas ni favoritos. La medición mejorada está desactivada en el flujo web. Google Analytics puede generar sus eventos técnicos de sesión y actividad a partir de esa vista. La personalización publicitaria y Google Signals están desactivados en la etiqueta.
 
 El código se carga de forma asíncrona y no impide usar la agenda si Analytics está bloqueado o no hay conexión. Las estadísticas se consultan en la propiedad `Agenda del congreso CMN 2026`, separada de la app de farmacias.
+
+## Trabajo entre asistentes
+
+Las reglas para crear, revisar, corregir y publicar están en `ACUERDO-ASISTENTES.md`. Ese archivo no concede permisos ni autoriza cambios por sí mismo. El titular del proyecto decide qué se publica.
